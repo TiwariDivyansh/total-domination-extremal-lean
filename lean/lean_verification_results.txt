@@ -1,0 +1,445 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+
+=== Arithmetic ===
+'TotalDomination.loss_identity_scaled' depends on axioms: [propext, Quot.sound]
+'TotalDomination.odd_square_scaled' depends on axioms: [propext, Quot.sound]
+
+=== Coverage ===
+'TotalDomination.slots_sum' depends on axioms: [propext, Quot.sound]
+'TotalDomination.repeats_sum' depends on axioms: [propext, Quot.sound]
+'TotalDomination.coverage_deficit' depends on axioms: [propext, Quot.sound]
+'TotalDomination.coverage_lower_bound' depends on axioms: [propext, Quot.sound]
+
+=== Graph ===
+'TotalDomination.extra_has_at_most_one_path_neighbor' depends on axioms: [propext, Quot.sound]
+'TotalDomination.common_support_forbids_edge' does not depend on any axioms
+'TotalDomination.adjacent_supports_forbid_edge' does not depend on any axioms
+'TotalDomination.one_neighbor_per_support' does not depend on any axioms
+
+=== Projection ===
+'TotalDomination.gap_triangle' depends on axioms: [propext, Quot.sound]
+'TotalDomination.gap_comm' depends on axioms: [propext, Quot.sound]
+'TotalDomination.root_gap_bounded' depends on axioms: [propext, Quot.sound]
+'TotalDomination.projection_bound' depends on axioms: [propext, Quot.sound]
+
+=== ThresholdArithmetic ===
+'TotalDomination.loss_below_three_halves' depends on axioms: [propext, Quot.sound]
+'TotalDomination.slack_zero_e_range' depends on axioms: [propext, Quot.sound]
+'TotalDomination.slack_half_e_range' depends on axioms: [propext, Quot.sound]
+'TotalDomination.slack_one_e_range' depends on axioms: [propext, Quot.sound]
+'TotalDomination.slack_zero_near_count' depends on axioms: [propext, Quot.sound]
+'TotalDomination.slack_half_near_count' depends on axioms: [propext, Quot.sound]
+'TotalDomination.zero_high_endpoint' depends on axioms: [propext, Quot.sound]
+'TotalDomination.half_high_endpoint' depends on axioms: [propext, Quot.sound]
+'TotalDomination.one_high_endpoint' depends on axioms: [propext, Quot.sound]
+'TotalDomination.zero_high_leaf' depends on axioms: [propext, Quot.sound]
+'TotalDomination.zero_forced_leaf' depends on axioms: [propext, Quot.sound]
+'TotalDomination.half_high_leaf' depends on axioms: [propext, Quot.sound]
+'TotalDomination.half_forced_leaf' depends on axioms: [propext, Quot.sound]
+'TotalDomination.one_leaf_level' depends on axioms: [propext, Quot.sound]
+'TotalDomination.one_high_leaf' depends on axioms: [propext, Quot.sound]
+'TotalDomination.even_alt_two_excluded' depends on axioms: [propext, Quot.sound]
+'TotalDomination.odd_alt_one_excluded' depends on axioms: [propext, Quot.sound]
+
+=== FiniteThreshold ===
+'TotalDomination.finite_even_42_to_56' does not depend on any axioms
+'TotalDomination.finite_threshold_58_to_77' does not depend on any axioms
+
+=== ShortestPaths ===
+'TotalDomination.WalkLen.append' depends on axioms: [propext, Quot.sound]
+'TotalDomination.WalkLen.reverse' depends on axioms: [propext, Quot.sound]
+'TotalDomination.WalkLen.zero_eq' does not depend on any axioms
+'TotalDomination.shortest_exists_of_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.shortest_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.dist_shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.dist_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.dist_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.dist_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.dist_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.edge_dist_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.shortest_levels_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.path_walk_between' depends on axioms: [propext, Quot.sound]
+'TotalDomination.geodesic_pair_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.true_geodesic_extra_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Incidence ===
+'TotalDomination.sum_map_add' depends on axioms: [propext, Quot.sound]
+'TotalDomination.sum_indicator' depends on axioms: [propext, Quot.sound]
+'TotalDomination.incidence_double_count' depends on axioms: [propext, Quot.sound]
+'TotalDomination.countP_unique_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.countP_union_le' depends on axioms: [propext, Quot.sound]
+'TotalDomination.edgeBool_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.extra_row_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.path_row_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.graph_row_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.dominating_column_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.graph_incidence_double_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.true_geodesic_coverage_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.true_geodesic_domination_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== GeodesicExistence ===
+'TotalDomination.walk_has_indexed_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.shortest_has_geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.list_max_exists' depends on axioms: [propext, Quot.sound]
+'TotalDomination.eccentric_geodesic_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.distance_domination_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== CoarseBound ===
+'TotalDomination.nodup_map_inj_on' depends on axioms: [propext, Quot.sound]
+'TotalDomination.nodup_append_disjoint' depends on axioms: [propext]
+'TotalDomination.perm_of_nodup_members' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.sum_append_nat' depends on axioms: [propext, Quot.sound]
+'TotalDomination.sum_perm_nat' depends on axioms: [propext, Quot.sound]
+'TotalDomination.range_sum_twice' depends on axioms: [propext, Quot.sound]
+'TotalDomination.deficit_sum' depends on axioms: [propext, Quot.sound]
+'TotalDomination.geodesic_list_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.path_extra_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.layer_sum_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.coarse_root_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== GlobalBound ===
+'TotalDomination.coarse_source_average_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.exists_other_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.connected_nontrivial_has_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.all_vertices_dominate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.minimum_tds_of_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.minimum_tds_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.totalDominationNumber_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.minimum_degree_vertices_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.coarse_minimum_degree_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== FinalArithmetic ===
+'TotalDomination.integer_square_from_gap' depends on axioms: [propext, Quot.sound]
+'TotalDomination.nearest_progression_square' depends on axioms: [propext, Quot.sound]
+'TotalDomination.even_classification_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.odd_classification_elimination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.even_sharp_loss_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.odd_sharp_loss_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== SlackGeometry ===
+'TotalDomination.index_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.path_edge_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.outside_row_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.endpoint_row_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.sum_mem_le' depends on axioms: [propext, Quot.sound]
+'TotalDomination.two_mem_sum_le' depends on axioms: [propext, Quot.sound]
+'TotalDomination.slack_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.unused_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.unused_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.repeat_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_adj_selected_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.row_positive_has_path_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.small_slack_selected_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.small_slack_all_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.zero_slack_selected_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.zero_slack_endpoints_unselected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.zero_slack_all_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.zero_slack_terminal_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Tiling ===
+Tiling.lean:46:57: warning: unused variable `he`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+Tiling.lean:55:57: warning: unused variable `he`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'TotalDomination.path_period_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.zero_slack_exact_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.exact_coverage_no_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.zero_slack_first_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.zero_slack_penultimate_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.zero_slack_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.zero_slack_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== HalfSlack ===
+'TotalDomination.terminal_neighbor_on_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.terminal_prev_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.terminal_leaf_if_all_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.exhausted_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.half_slack_all_path_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.half_slack_one_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.half_slack_forced_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== LossProjection ===
+'TotalDomination.extras_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.path_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.root_exact_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.nearest_path_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.nearIndex_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.delta_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.delta_path_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.small_slack_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.zero_slack_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.geodesic_pair_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.true_projection_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.list_sum_mono_nat' depends on axioms: [propext, Quot.sound]
+'TotalDomination.list_sum_mul_nat' depends on axioms: [propext]
+'TotalDomination.list_sum_const_nat' depends on axioms: [propext, Quot.sound]
+'TotalDomination.reversed_range_sum' depends on axioms: [propext, Quot.sound]
+'TotalDomination.positive_part_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.delta_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.true_summed_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== LeafAveraging ===
+LeafAveraging.lean:79:52: warning: unused variable `hv`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'TotalDomination.path_zero_eq_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.leaf_on_path_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.leaf_degree_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.degree_one_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.degree_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.min_degree_iff_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.rootSum_max_min_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.sum_map_int_add' depends on axioms: [propext, Quot.sound]
+'TotalDomination.sum_map_int_const' depends on axioms: [propext, Quot.sound]
+'TotalDomination.sum_map_int_mul' depends on axioms: [propext]
+'TotalDomination.sum_map_int_mono' depends on axioms: [propext, Quot.sound]
+'TotalDomination.sum_of_nat_cast' depends on axioms: [propext]
+'TotalDomination.sum_map_int_sub' depends on axioms: [propext, Quot.sound]
+'TotalDomination.sum_perm_int' depends on axioms: [propext, Quot.sound]
+'TotalDomination.average_loss_decomposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== ScreenBridge ===
+'TotalDomination.sum_if_count' depends on axioms: [propext]
+'TotalDomination.count_complement' depends on axioms: [propext, Quot.sound]
+'TotalDomination.count_eq_one_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.forced_average_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.nonroot_average_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.near_leaf_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.concave_min' depends on axioms: [propext, Quot.sound]
+
+=== ScreenTheorems ===
+'TotalDomination.projection_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.A_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.forced_leaf_screen_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.nonroot_leaf_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.nonroot_leaf_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== FiniteBridge ===
+'TotalDomination.finite_order_pass' depends on axioms: [propext, Quot.sound]
+'TotalDomination.finite_screen_pass' depends on axioms: [propext, Quot.sound]
+'TotalDomination.screen_extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== FiniteReduction ===
+'TotalDomination.bound8_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.eccentric_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.budget_to_nat' depends on axioms: [propext, Quot.sound]
+'TotalDomination.finite_graph_slack_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== FiniteSharp ===
+'TotalDomination.bound8_formula' depends on axioms: [propext, Quot.sound]
+'TotalDomination.finite_sharp_root_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.finite_sharp_average_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Matching ===
+'TotalDomination.involution_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.involution_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.involution_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== AllPathClassification ===
+'TotalDomination.extra_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.extra_list_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_repeats_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.allpath_support_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.extra_nonleaf_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.extra_support_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.exact_prefix_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.allpath_terminal_triple_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.triple_support_partner_gap' depends on axioms: [propext, Quot.sound]
+'TotalDomination.two_extra_neighbors_support_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.classification_all_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== WitnessArithmetic ===
+'TotalDomination.witness_center_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.witness_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.witness_e_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== ConfigTools ===
+'TotalDomination.distinct_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.outside_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.outside_adj_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.level_adj_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.path_adj_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.outside_nonroot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.terminal_nonroot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.leaf_or_second_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.three_mem_sum_le' depends on axioms: [propext, Quot.sound]
+'TotalDomination.three_adj_selected_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.exact_of_unused_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.exact_except_one_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.first_selected_of_path_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.exact_prefix_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.no_selected_triangle_supports' does not depend on any axioms
+'TotalDomination.far_unselected_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.erase_length_plus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.erase_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.deficiency_except_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== OneExtraConfig ===
+'TotalDomination.one_extra_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.one_extra_attachment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.one_extra_unused' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.one_extra_path_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.one_extra_selected_end_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.one_extra_selected_end_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.one_extra_unselected_end_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.one_extra_unselected_end_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== SupportMatching ===
+'TotalDomination.support_edge_restrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.periodic_indices_gap_three' depends on axioms: [propext, Quot.sound]
+'TotalDomination.matching_list_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.support_matching_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.nodup_subset_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.injective_list_map_length_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== OneExtraHigh ===
+'TotalDomination.highLabel_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.highLabel_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.highLabel_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.highLabel_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.high_label_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.high_label_partner_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.high_extra_no_path_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.high_extra_path_neighbor_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.one_extra_high_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== ReservedPairing ===
+ReservedPairing.lean:24:5: warning: unused variable `hDx`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ReservedPairing.lean:24:19: warning: unused variable `hDz`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ReservedPairing.lean:24:33: warning: unused variable `hDq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'TotalDomination.shortest_predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.reserved_three_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== OneExtraLow ===
+'TotalDomination.low_far_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.one_extra_low_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.classification_one_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== TwoExtraConfig ===
+TwoExtraConfig.lean:81:31: warning: unused variable `hsl`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+TwoExtraConfig.lean:81:56: warning: unused variable `he`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+TwoExtraConfig.lean:107:32: warning: unused variable `ht`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'TotalDomination.two_extra_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_extra_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_extra_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_extra_distinct_attachments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_extra_path_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_extra_no_terminal_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_extra_terminal_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.terminal_witness_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_extra_nonadj_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== TwoExtraGeometry ===
+'TotalDomination.two_extra_end_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_extra_noend_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== TwoExtraLow ===
+'TotalDomination.reserved_geodesic_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.reserved_geodesic_pairing_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_extra_noend_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== TwoExtraEndLow ===
+'TotalDomination.two_extra_end_low_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== TwoExtraHigh ===
+'TotalDomination.two_extra_high_support_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_extra_high_no_path_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_extra_high_support_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.two_extra_high_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== FullClassification ===
+'TotalDomination.classification_two_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.classification_two_noend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.classification_two_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.classification_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== FiniteComplete ===
+'TotalDomination.finite_sharp_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== LargeArithmetic ===
+LargeArithmetic.lean:107:44: warning: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+LargeArithmetic.lean:142:44: warning: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'TotalDomination.int_sq_nonneg' depends on axioms: [propext, Quot.sound]
+'TotalDomination.int_square_strict_bounds' depends on axioms: [propext, Quot.sound]
+'TotalDomination.bound8_large_budget' depends on axioms: [propext, Quot.sound]
+'TotalDomination.large_e_range_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.large_e_range_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.large_e_range_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.scaled_concave_min' depends on axioms: [propext, Quot.sound]
+'TotalDomination.large_zero_high_prod' depends on axioms: [propext, Quot.sound]
+'TotalDomination.large_zero_forced_prod' depends on axioms: [propext, Quot.sound]
+'TotalDomination.large_half_high_prod' depends on axioms: [propext, Quot.sound]
+'TotalDomination.large_half_forced_prod' depends on axioms: [propext, Quot.sound]
+'TotalDomination.large_one_high_prod' depends on axioms: [propext, Quot.sound]
+'TotalDomination.large_one_leaf_level' depends on axioms: [propext, Quot.sound]
+
+=== LargeScreen ===
+'TotalDomination.large_zero_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.large_half_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.large_one_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== LargeReduction ===
+'TotalDomination.large_graph_slack_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== FullUpper ===
+'TotalDomination.large_sharp_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.sharp_average_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.sharp_total_domination_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== WitnessGraph ===
+'TotalDomination.ThetaVertex.triangle_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.four_cycle_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.five_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.level_compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== WitnessDistance ===
+'TotalDomination.ThetaVertex.level_zero' depends on axioms: [propext, Quot.sound]
+'TotalDomination.ThetaVertex.predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.walk_from_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.walk_level_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.dist_from_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.not_leaf_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.leaf_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== WitnessLists ===
+WitnessLists.lean:112:36: warning: unused variable `hL`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+WitnessLists.lean:157:19: warning: `List.length_eq_one` has been deprecated: use `List.length_eq_one_iff` instead
+'TotalDomination.finRange_mem' depends on axioms: [propext, Quot.sound]
+'TotalDomination.finRange_nodup' depends on axioms: [propext, Quot.sound]
+'TotalDomination.finRange_val' depends on axioms: [propext, Quot.sound]
+'TotalDomination.period_count' depends on axioms: [propext, Quot.sound]
+'TotalDomination.ThetaVertex.vertices_length' depends on axioms: [propext, Quot.sound]
+'TotalDomination.ThetaVertex.vertices_all' depends on axioms: [propext, Quot.sound]
+'TotalDomination.ThetaVertex.vertices_nodup' depends on axioms: [propext, Quot.sound]
+'TotalDomination.ThetaVertex.tds_mem' depends on axioms: [propext, Quot.sound]
+'TotalDomination.ThetaVertex.tds_nodup' depends on axioms: [propext, Quot.sound]
+'TotalDomination.ThetaVertex.tds_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.tds_dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.minimum_degree_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== WitnessSums ===
+'TotalDomination.ThetaVertex.odd_left_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.odd_right_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.root_sum_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.root_sum_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== WitnessEquality ===
+'TotalDomination.ThetaVertex.even_layer_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.odd_layer_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.even_witness_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.odd_witness_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== SharpTheorem ===
+'TotalDomination.graph_loss_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.ThetaVertex.candidate_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.sharp_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotalDomination.sharp_extremal_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]

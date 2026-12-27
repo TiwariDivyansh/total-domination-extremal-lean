@@ -1,0 +1,7 @@
+{
+  "tested": 250,
+  "relevant_low_deficit_cases": 2,
+  "failures": 0,
+  "seed": 2672026,
+  "note": "MILP optimum and feasible solution checked. Not exhaustive."
+}

@@ -1,0 +1,17 @@
+PASS loss_below_three_halves: scaled by 4, shifted numerator x + 57
+PASS slack_zero_e_range: scaled by 50, shifted numerator 2*x**2 + 187*x + 2043
+PASS slack_half_e_range: scaled by 36, shifted numerator x**2 + 102*x + 1566
+PASS slack_one_e_range: scaled by 100, shifted numerator x**2 + 106*x + 1234
+PASS slack_zero_near_count: scaled by 20, shifted numerator 3*x + 159
+PASS slack_half_near_count: scaled by 12, shifted numerator x + 27
+PASS zero_high_endpoint: scaled by 1600, shifted numerator 161*x**2 + 24196*x + 907764
+PASS half_high_endpoint: scaled by 12, shifted numerator x**2 + 150*x + 5616
+PASS one_high_endpoint: scaled by 900, shifted numerator 91*x**2 + 13806*x + 523224
+PASS zero_high_leaf: scaled by 320, shifted numerator 35*x**2 + 3132*x + 27756
+PASS zero_forced_leaf: scaled by 100, shifted numerator 21*x**2 + 1691*x + 9
+PASS half_high_leaf: scaled by 36, shifted numerator 5*x**2 + 435*x + 3069
+PASS half_forced_leaf: scaled by 9, shifted numerator 2*x**2 + 183*x + 1827
+PASS one_leaf_level: scaled by 12, shifted numerator x + 15
+PASS one_high_leaf: scaled by 180, shifted numerator 25*x**2 + 2178*x + 14724
+PASS even_alt_two_excluded: scaled by 10, shifted numerator 2*x + 121
+PASS odd_alt_one_excluded: scaled by 20, shifted numerator 3*x + 99

@@ -1,0 +1,12 @@
+PASS: loss identity and odd-order completed square
+PASS: B < 3/2
+PASS: D <= 1.26n
+PASS: eccentricity deviation <= sqrt(3n)
+PASS: sqrt(3n) <= n/10
+PASS: leaf distance coefficient >= 0.39
+PASS: leaf distance additive term <= 11
+PASS: far leaf average exceeds B
+PASS: no additional near leaf for slack one
+PASS: even-order alternatives 1,2,4 exceed D=3
+PASS: odd-order alternative 1 excluded
+PASS: all eight residue-class corrections (period eight by definition)
